@@ -13,7 +13,7 @@ A minimal, GitHub-ready example showing how a Temporal workflow can submit an AW
 ## Prerequisites
 - Python 3.9+ (matches the Dockerfile base image).
 - Temporal Cloud namespace (or a self-hosted cluster).
-- AWS account with Batch + SQS (if you use the queue helper).
+- AWS account with Batch.
 - Credentials available to the scripts (via `AWS_PROFILE`, env vars, or instance role).
 
 ## Setup
